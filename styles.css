@@ -59,7 +59,7 @@ textarea{min-height:140px;resize:vertical}
 
 .btn{background:var(--accent);color:#fff;padding:0.95rem 1.4rem;border-radius:999px;border:0;cursor:pointer;font-weight:700;transition:transform 0.16s ease,background 0.16s ease;display:inline-flex;align-items:center;justify-content:center}
 .btn:hover{background:#256d45;transform:translateY(-1px)}
-.btn.outline{background:color:var(--accent);border:2px solid var(--accent)} 
+.btn.outline{background:transparent;color:var(--accent);border:2px solid var(--accent)}
 .btn.outline:hover{background:var(--accent);color:#fff}
 
 @media (max-width:1024px){
